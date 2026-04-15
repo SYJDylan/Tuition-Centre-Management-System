@@ -1,0 +1,4 @@
+Class Name: Form 4 Science
+Tuition Fee: 150
+Day: Mon
+Time: 1830-2030

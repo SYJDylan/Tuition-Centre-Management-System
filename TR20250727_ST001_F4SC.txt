@@ -1,0 +1,32 @@
+=================================
+TUITION PAYMENT RECEIPT
+=================================
+Receipt ID: TR20250727_ST001_F4SC
+Date: 2025-07-27
+Time: 01:26:32
+
+-----------------------------
+STUDENT INFORMATION
+-----------------------------
+Student ID: ST001
+Name: Grace
+Contact: 0195483479
+
+-----------------------------
+PAYMENT DETAILS
+-----------------------------
+Subject ID: F4SC
+Class Name: Form 4 Science
+Month/Year: JULY 2025
+Tuition Fee: RM150.00
+Payment Method: Cash/Bank Transfer
+
+-----------------------------
+BALANCE & STATUS
+-----------------------------
+Amount Paid: RM150.00
+New Balance: RM0.00
+
+=================================
+*This is an auto-generated receipt.
+=================================

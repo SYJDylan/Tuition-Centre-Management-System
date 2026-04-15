@@ -1,0 +1,4 @@
+Class Name: Form 5 Science
+Tuition Fee: 150
+Day: Mon
+Time: 1600-1800
